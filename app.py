@@ -1,0 +1,1 @@
+from flask import Flask, render_templatefrom tarifler import tariflerapp = Flask(__name__)@app.route("/")def anasayfa():    return render_template("index.html", tarifler=tarifler)@app.route("/tarif/<kisa_ad>")def tarif_sayfasi(kisa_ad):    return render_template("tarif.html", tarif=tarifler[kisa_ad])if __name__ == "__main__":    app.run(debug=True, port=5001)
