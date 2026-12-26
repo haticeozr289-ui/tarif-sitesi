@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block icerik %}  <div class="kartlar">    {% for kisa_ad, t in tarifler.items() %}      <a class="kart" href="/tarif/{{ kisa_ad }}">        <img src="/static/resimler/{{ kisa_ad }}.jpg" alt="" onerror="this.style.display='none'">        <h2>{{ t.ad }}</h2>        <p>{{ t.sure }} dk</p>      </a>    {% endfor %}  </div>{% endblock %}
